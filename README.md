@@ -1,4 +1,4 @@
-# MiniUniswapV1
+# DexUniswapV1
 
 A decentralized automated market maker (AMM) built with **Solidity** and **Foundry**, inspired by the core architecture of Uniswap V1. It implements the foundational building blocks of an on-chain token swap protocol—including a factory contract, exchange pool, and ERC-20 token integration—allowing users to provide liquidity and execute decentralized swaps.
 
@@ -59,6 +59,6 @@ This project avoids storing plaintext private keys in `.env` files or source cod
 ### 1. Clone and Install Dependencies
 
 ```bash
-git clone https://github.com/Obies/mini-uniswap-v1.git
+git clone https://github.com/Obies/dex-uniswap-v1.git
 cd mini-uniswap-v1
 forge install
