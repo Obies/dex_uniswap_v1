@@ -1,0 +1,16 @@
+#Secrets & environment
+.env
+*.env
+.env.*
+
+#Compiler/Foundry artifacts
+out/
+cache/
+broadcast/
+
+#Python venv
+.venv/
+
+#OS / Editor files
+.DS_Store
+Thumbs.db
