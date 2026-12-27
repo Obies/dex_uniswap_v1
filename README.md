@@ -60,5 +60,5 @@ This project avoids storing plaintext private keys in `.env` files or source cod
 
 ```bash
 git clone https://github.com/Obies/dex_uniswap_v1.git
-cd mini-uniswap-v1
+cd dex-uniswap-v1
 forge install
